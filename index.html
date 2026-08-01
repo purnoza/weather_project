@@ -1,11 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather Api</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App UI</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-    <h1>puja</h1>
+  <div class="container">
+    <div class="search-box">
+      <input
+        id="cityInput"
+        type="text"
+        placeholder="Enter city name..."
+      />
+
+      <button id="searchBtn">
+        🔍 Search
+      </button>
+    </div>
+
+    <div id="status"></div>
+    <div id="result"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+
+      <div class="developer">
+        <img
+          src="https://scontent.fdac172-1.fna.fbcdn.net/v/t39.30808-6/516519819_717315094561675_8093001746283994340_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=PuQ3mchZWvwQ7kNvwHEOnUI&_nc_oc=AdmL-gGDMb1GSfmIB_TROCJGy6G3wDODxsYMxSkP6MKAP3RcKU2H94JkAxtlqlHrhRs&_nc_zt=23&_nc_ht=scontent.fdac172-1.fna&_nc_gid=PusRHSNJ3RPC1uM4IH_hmw&oh=00_AfXQtXSV1kn6h_W0D_O5i-LWnR-J-F0jU2h28rPnViiyDg&oe=68BAEFB0"
+          alt="Developer"
+        />
+
+        <p>
+          Developed by <strong>Puja Ahmed</strong>
+        </p>
+      </div>
+
+      <div class="copyright">
+      2025 Weather App
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js" type="module"></script>
 </body>
 </html>
